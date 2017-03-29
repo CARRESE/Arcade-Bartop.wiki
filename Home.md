@@ -1,21 +1,20 @@
 Bienvenido a la wiki del proyecto Arcade-Bartop
 ***
 
-
 ## BOM
 
-1. Juego de 2 mandos con controlador Zero Delay 
-1. Raspberry PI 2 o 3. Tienda
-1. Tarjeta SD 8/16 Gb
-1. Micro USB power supply > 2.5AMP
-1. Monitor 19 " TFT.
+1. Raspberry PI 2 o 3. [Tienda](https://www.amazon.es/gp/product/B01CD5VC92/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
+1. Tarjeta SD 8/16 Gb. [Tienda](https://www.amazon.es/SanDisk-Ultra-Tarjeta-Micro-adaptador/dp/B013UDL5RU/ref=sr_1_4?s=electronics&ie=UTF8&qid=1481012923&sr=1-4&keywords=SANDISK+ULTRA+MICRO+SD+32+GB)
+1. Micro USB power supply > 2.5AMP y caja de Raspberri [Tienda](https://www.amazon.es/gp/product/B01FYVFPOU/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
+1. Monitor 19 " TFT (formato 4:3 o 5:4).
+1. Kit Arcade Game x2 Spanish Joysticks Negros 16 botones 2player Interfaz USB [Tienda](http://www.ebay.es/itm/Kit-Arcade-Game-x2-Spanish-Joysticks-Negros-16-botones-2player-Interfaz-USB-/262801491358?var=&hash=item82cdb5d6e5)
 1. Distribuidor de tomas de corriente 3 enchufes.
 1. Enchufe de módulo de entrada interruptor fusible.
-1. Juego 2 altavoces con control de volumen.
+1. Juego 2 altavoces con control de volumen.[Tienda](https://www.amazon.es/AmazonBasics-Altavoces-cable-para-ordenador/dp/B00GHY5F3K)
 1. Tubo fluorescente para marquesina superior.
 1. Tornilleria y bisagras.
 1. U molding (cantoneras en forma de U).
-1. Adaptador VGA a HDMI.
+1. Adaptador VGA a HDMI.[Tienda](https://www.amazon.es/gp/product/B00YXNGS0G/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
 1. Juego de metacrilatos.
 1. Artes (Vinilos).
 1. Juego de piezas cortadas de madera según plano (MDF 16 mm).
