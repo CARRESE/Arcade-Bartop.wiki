@@ -13,7 +13,7 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 1. Juego 2 altavoces con control de volumen.[Tienda](https://www.amazon.es/AmazonBasics-Altavoces-cable-para-ordenador/dp/B00GHY5F3K)
 1. Tubo fluorescente para marquesina superior.
 1. Tornilleria y bisagras.
-1. U molding (cantoneras en forma de U).
+1. U molding (cantoneras en forma de U).[Tienda](Canto U-MOLDING 16mm 5m para recreativa arcade cabinet, bartop jamma edge PVC)
 1. Adaptador VGA a HDMI.[Tienda](https://www.amazon.es/gp/product/B00YXNGS0G/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
 1. Juego de metacrilatos.
 1. Artes (Vinilos).
