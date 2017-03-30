@@ -1,7 +1,7 @@
 Bienvenido a la wiki del proyecto Arcade-Bartop
 ***
 
-##LISTA DE MATERIALES
+LISTA DE MATERIALES
 
 1. Raspberry PI 2 o 3. [Tienda](https://www.amazon.es/gp/product/B01CD5VC92/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
 1. Tarjeta SD 8/16 Gb. [Tienda](https://www.amazon.es/SanDisk-Ultra-Tarjeta-Micro-adaptador/dp/B013UDL5RU/ref=sr_1_4?s=electronics&ie=UTF8&qid=1481012923&sr=1-4&keywords=SANDISK+ULTRA+MICRO+SD+32+GB)
