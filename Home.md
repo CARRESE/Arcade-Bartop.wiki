@@ -28,6 +28,6 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 
 # **ENLACES DE INTERÉS**
 
-https://www.recalbox.com/
-http://zonaarcade.forumcommunity.net/
+1. https://www.recalbox.com/
+1. http://zonaarcade.forumcommunity.net/
 
