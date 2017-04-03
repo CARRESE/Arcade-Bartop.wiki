@@ -25,7 +25,7 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 ***
 # **DISEÑO DE MADERAS Y METACRILATO**
 
-
+[Planos acotados del corte de la madera](https://github.com/CARRESE/Arcade-Bartop/blob/master/Madera%20y%20metacrilato/Planos%20madera%20y%20metacrilato%202D.pdf)
 # **ENLACES DE INTERÉS**
 
 1. https://www.recalbox.com/
