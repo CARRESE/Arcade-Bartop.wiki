@@ -24,3 +24,10 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 
 ***
 # **PLANTILLAS PARA CORTE DE MADERA**
+
+
+# **ENLACES DE INTERÉS**
+
+https://www.recalbox.com/
+http://zonaarcade.forumcommunity.net/
+
