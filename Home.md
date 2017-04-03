@@ -1,7 +1,7 @@
 Bienvenido a la wiki del proyecto Arcade-Bartop
 ***
 # **VÍDEO EXPLICATIVO**
-[![Proyecto arcade](https://www.youtube.com/upload_thumbnail?v=8YegRT235cs&t=hqdefault&ts=1491210853461)](https://www.youtube.com/embed/8YegRT235cs "Proyecto arcade")
+[![Proyecto arcade](https://i.ytimg.com/vi/8YegRT235cs/hqdefault.jpg)](https://www.youtube.com/embed/8YegRT235cs "Proyecto arcade")
 
 
 # **LISTA DE MATERIALES**
