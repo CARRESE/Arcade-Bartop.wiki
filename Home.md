@@ -23,7 +23,7 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 1. Juego de piezas cortadas de madera según plano (MDF 16 mm).
 
 ***
-# **PLANTILLAS PARA CORTE DE MADERA**
+# **DISEÑO DE MADERAS Y METACRILASTOS**
 
 
 # **ENLACES DE INTERÉS**
