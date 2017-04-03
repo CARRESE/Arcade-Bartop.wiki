@@ -1,8 +1,7 @@
 Bienvenido a la wiki del proyecto Arcade-Bartop
 ***
 # **VÍDEO EXPLICATIVO**
-'<iframe width="560" height="315" src="https://www.youtube.com/embed/8YegRT235cs" frameborder="0" allowfullscreen></iframe>'
-
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/8YegRT235cs" frameborder="0" allowfullscreen></iframe>`
 # **LISTA DE MATERIALES**
 
 1. Raspberry PI 2 o 3. [Tienda](https://www.amazon.es/gp/product/B01CD5VC92/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
