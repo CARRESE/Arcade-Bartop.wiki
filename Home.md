@@ -36,7 +36,7 @@ Puedes acceder al diseño de la máquina realizada en FREECAD
 Además se han realizado piezas para organizar el cableado interno de la máquina, como son abrazaderas, tapas para proteger las partes activas de alimentación, soporte para las regletas de conexión, plantillas para mecanizar los altavoces...
 
 # **PLANTILLAS DE CORTE**
-Todas las plantillas están realizadas para ser impresas en un A3, sin ningún tipo de escalado. Puedes acceder a ellas pulsando aquí.
+Todas las plantillas están realizadas para ser impresas en un A3, sin ningún tipo de escalado. Puedes acceder a ellas pulsando 
 
 # **ENLACES DE INTERÉS**
 
