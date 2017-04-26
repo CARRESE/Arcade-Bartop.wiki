@@ -36,7 +36,9 @@ Puedes acceder al diseño de la máquina realizada en FREECAD
 Además se han realizado piezas para organizar el cableado interno de la máquina, como son abrazaderas, tapas para proteger las partes activas de alimentación, soporte para las regletas de conexión, plantillas para mecanizar los altavoces...
 
 # **PLANTILLAS DE CORTE**
-Todas las plantillas están realizadas para ser impresas en un A3, sin ningún tipo de escalado. Puedes acceder a ellas pulsando 
+Todas las plantillas están realizadas para ser impresas sin nigún tipo de escalado en un A3. 
+Existen plantillas para realizar un panel de mandos con 4 y 6 botones por jugador.
+Puedes acceder a ellas pulsando [aquí](https://github.com/CARRESE/Arcade-Bartop/tree/master/Plantillas)
 
 # **ENLACES DE INTERÉS**
 
