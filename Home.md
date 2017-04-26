@@ -28,7 +28,7 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 [Planos acotados del corte de la madera y metacrilato](https://github.com/CARRESE/Arcade-Bartop/blob/master/Madera%20y%20metacrilato/Planos%20madera%20y%20metacrilato%202D.pdf)
 
 
-#**DISEÑO DE LA MÁQUINA EN 3D CON FREECAD**
+# **DISEÑO DE LA MÁQUINA EN 3D CON FREECAD**
 ![](https://github.com/CARRESE/Arcade-Bartop/blob/master/Dise%C3%B1o%203D/Captura_arcade_3D.png)
 
 
