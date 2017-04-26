@@ -30,6 +30,8 @@ Bienvenido a la wiki del proyecto Arcade-Bartop
 
 #**DISEÑO DE LA MÁQUINA EN 3D CON FREECAD**
 ![](https://github.com/CARRESE/Arcade-Bartop/blob/master/Dise%C3%B1o%203D/Captura_arcade_3D.png)
+
+
 Puedes acceder al diseño de la máquina realizada en FREECAD aquí.
 Además se han realizado piezas para organizar el cableado interno de la máquina, como son abrazaderas, tapas para proteger las partes activas de alimentación, soporte para las regletas de conexión, plantillas para mecanizar los altavoces...
 
